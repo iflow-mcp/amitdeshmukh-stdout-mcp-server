@@ -1,6 +1,6 @@
 {
   "type": "module",
-  "name": "stdout-mcp-server",
+  "name": "@iflow-mcp/amitdeshmukh-stdout-mcp-server",
   "version": "1.0.6",
   "main": "index.js",
   "scripts": {
@@ -12,7 +12,7 @@
     "release": "npm run build && npm publish --access public"
   },
   "bin": {
-    "stdout-mcp-server": "build/index.js"
+    "amitdeshmukh-stdout-mcp-server": "build/index.js"
   },
   "files": [
     "build"

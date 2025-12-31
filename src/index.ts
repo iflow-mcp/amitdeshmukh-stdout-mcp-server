@@ -33,7 +33,7 @@ function logJson(message: string): void {
     timestamp: new Date().toISOString(),
     message,
   };
-  console.log(JSON.stringify(entry));
+  console.error(JSON.stringify(entry));
 }
 
 // Create server instance
@@ -106,7 +106,7 @@ async function startFileWatcher(): Promise<void> {
                 message: line.trim(),
               };
               logStore.push(entry);
-              console.log(JSON.stringify(entry));
+              console.error(JSON.stringify(entry));
 
               if (logStore.length > MAX_STORED_LOGS) {
                 logStore.shift();
